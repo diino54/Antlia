@@ -120,11 +120,6 @@ the family library is in `~/.steam_toolkit_family.json`, so delete those files t
 | [Architecture](docs/ARCHITECTURE.md) | Modules, sessions and how cloud files are deleted |
 | [Visual design](DESIGN.md) | Colors, light, geometry and motion |
 
-## About
-
-This whole app is 100% vibe-coded with AI. I have no damn clue what's going on
-in the code, but it runs, it looks good and it does its job for me 👍
-
 ## License
 
 Antlia is released under the [MIT License](LICENSE). It belongs to one family with
